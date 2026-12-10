@@ -9,6 +9,8 @@ Entries below 0.4.0 were reconstructed from the commit history after the fact.
 
 ## [Unreleased]
 
+## [0.4.18] - 2026-12-10
+
 ### Dependencies
 
 - Update the gcr.io/distroless/python3-debian13 image to digest d8a7b1a.
