@@ -5,7 +5,7 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir --target /deps -r requirements.txt
 
-FROM gcr.io/distroless/python3-debian13@sha256:60f43344eca65b633376f99f3113aed332f18d2413c86338c0e5c05ae24a852b
+FROM gcr.io/distroless/python3-debian13@sha256:d8a7b1a5a8bacc87574b8e37fafaa834f87acfca20ee2cbeddda6f4c8fa4764d
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONPATH=/deps
