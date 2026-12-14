@@ -9,6 +9,12 @@ Entries below 0.4.0 were reconstructed from the commit history after the fact.
 
 ## [Unreleased]
 
+## [0.4.19] - 2026-12-14
+
+### Dependencies
+
+- Update msmart-ng from ==2026.9.0 to ==2026.11.1.
+
 ## [0.4.18] - 2026-12-10
 
 ### Dependencies
@@ -50,7 +56,6 @@ Entries below 0.4.0 were reconstructed from the commit history after the fact.
 ### Dependencies
 
 - Update the gcr.io/distroless/python3-debian13 image to digest 3f3fd24.
-- Update msmart-ng from ==2026.9.0 to ==2026.11.1.
 
 ## [0.4.11] - 2026-11-13
 
