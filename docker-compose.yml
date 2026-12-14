@@ -2,7 +2,7 @@ name: midea-mqtt-bridge
 
 services:
   midea-bridge:
-    image: ghcr.io/sidey79/midea-mqtt:0.4.11@sha256:046730ab82933240500278986192882750aeda5d5234487651172bcccd3d829f
+    image: ghcr.io/sidey79/midea-mqtt:0.4.18@sha256:aaa8ce1a3f857d7c939e9abf282b8305c32a79e2089d5a2a2ce30fcf678fd826
     environment:
       LOG_LEVEL: ${LOG_LEVEL:-INFO}
       MQTT_HOST: ${MQTT_HOST:-fhem}
