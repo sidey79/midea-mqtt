@@ -14,6 +14,8 @@ Entries below 0.4.0 were reconstructed from the commit history after the fact.
 ### Dependencies
 
 - Update the python image to digest 608ead8.
+- Update python from 3.13 to 3.15.
+- Update python from 3.13-slim to 3.15-slim.
 
 ## [0.4.19] - 2026-12-14
 
