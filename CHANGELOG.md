@@ -9,6 +9,10 @@ Entries below 0.4.0 were reconstructed from the commit history after the fact.
 
 ## [Unreleased]
 
+### Dependencies
+
+- Update the python image to digest 608ead8.
+
 ## [0.4.19] - 2026-12-14
 
 ### Dependencies
